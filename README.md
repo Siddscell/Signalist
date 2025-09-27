@@ -116,12 +116,6 @@ Signalist/
 
 ---
 
-## 📚 Learn More
-
-This project is part of a comprehensive tutorial available on the [JavaScript Mastery YouTube channel](https://www.youtube.com/javascriptmastery). Follow along to learn how to build projects like these step by step in a beginner-friendly manner.
-
----
-
 ## 🤝 Contributing
 
 Contributions are welcome! To contribute:
